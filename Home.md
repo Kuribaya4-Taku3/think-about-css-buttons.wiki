@@ -21,4 +21,11 @@ npm install
 `
 とかね。
 
+---
 
+![test](http://arakaze.ready.jp/wp-content/uploads/2014/02/IMG_1524.jpg)
+
+## OTHER SITE
+
+[PORTFOLIO](https://takumi-output.com/)  
+[Su-Cue | "好き"に耳を傾け発信するWebマガジン](https://su-cue.com)
